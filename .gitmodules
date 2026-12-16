@@ -16,3 +16,6 @@
 [submodule "nixpkgs-26.05"]
 	path = nixpkgs-26.05
 	url = https://github.com/Atemu/nixpkgs
+[submodule "ncro"]
+	path = ncro
+	url = https://github.com/manic-systems/ncro/
